@@ -1,0 +1,26 @@
+/mvnw text eol=lf
+
+# Tự động chuẩn hoá line endings thành LF khi commit
+* text=auto
+
+# Các file code luôn dùng LF
+*.java text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+
+# Batch script Windows giữ nguyên CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# File nhị phân
+*.png binary
+*.jpg binary
+*.gif binary
+*.pdf binary
+*.zip binary
