@@ -1,4 +1,4 @@
-package com.mss301.demon;
+package com.impera.demon;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

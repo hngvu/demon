@@ -6,14 +6,15 @@ networks:
     driver: bridge
 
 services:
-  # 2. Database
+  # 2. Postgres
   postgres:
     image: postgres:15-alpine
     container_name: postgres
+    user: "999:999"
     environment:
-      POSTGRES_DB:
-      POSTGRES_USER:
-      POSTGRES_PASSWORD:
+      POSTGRES_DB: defaultdb
+      POSTGRES_USER: sa
+      POSTGRES_PASSWORD: 123456
     ports:
       - "54320:5432"
     volumes:
@@ -29,7 +30,8 @@ services:
   # 3. Redis
   redis:
     image: redis:7-alpine
-    container_name: app-redis
+    container_name: redis
+    user: "1001:1001"
     command: redis-server --appendonly yes --requirepass redispass
     ports:
       - "63790:6379"
@@ -63,7 +65,7 @@ services:
       - "5005:5005"  # Debug port
     environment:
       - SPRING_PROFILES_ACTIVE=dev
-      - DB_HOST=postgres  # 👈 Dùng service name trong network
+      - DB_HOST=postgres  # Dùng service name trong network
       - DB_PORT=5432
       - REDIS_HOST=redis
       - REDIS_PORT=6379

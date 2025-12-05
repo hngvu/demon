@@ -1,4 +1,4 @@
-package com.mss301.demon;
+package com.impera.demon;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

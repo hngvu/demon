@@ -1,0 +1,27 @@
+spring:
+  main:
+    banner-mode: off
+  datasource:
+    url: {DB_URL:jdbc:postgresql://localhost:54320/defaultdb}
+    username: {DB_USERNAME:sa}
+    password: {DB_PASSWORD:123456}
+    driver-class-name: org.postgresql.Driver
+  data:
+    redis:
+      host: {REDIS_HOST:localhost}
+      port: {REDIS_PORT:63790}
+      password: {REDIS_PASSWORD:redispass}
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+      properties:
+        hibernate:
+          format_sql: true
+logging:
+  level:
+    root: info
+    org.springframework: debug
+    org.hibernate.sql: debug
+    org.hibernate.type.descriptor.sql: trace
+    com.impera: debug

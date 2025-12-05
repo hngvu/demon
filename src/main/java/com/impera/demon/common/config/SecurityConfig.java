@@ -1,4 +1,4 @@
-package com.mss301.demon.common.config;
+package com.impera.demon.common.config;
 
 import org.springframework.context.annotation.Configuration;
 
